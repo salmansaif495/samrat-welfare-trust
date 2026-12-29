@@ -1,0 +1,54 @@
+{
+  "name": "SAMRAT WELFARE AND TRUST",
+  "short_name": "Samrat Trust",
+  "description": "সম্রাট ওয়েলফেয়ার এন্ড ট্রাস্ট — দান, সমাজসেবা কার্যক্রম, যাকাত ক্যালকুলেটর, আমল প্রতিযোগিতা এবং ট্রাস্টের বিস্তারিত তথ্য।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0B5CAD",
+  "categories": ["lifestyle", "social", "finance", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "দান করুন",
+      "short_name": "দান",
+      "url": "./index.html#activities",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "আমল প্রতিযোগিতা",
+      "short_name": "আমল",
+      "url": "./index.html#amal",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "যাকাত ক্যালকুলেটর",
+      "short_name": "যাকাত",
+      "url": "./index.html#zakat",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
