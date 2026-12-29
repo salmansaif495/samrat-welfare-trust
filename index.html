@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SAMRAT WELFARE AND TRUST — সম্রাট ওয়েলফেয়ার এন্ড ট্রাস্ট</title>
+  <meta name="description" content="SAMRAT WELFARE AND TRUST — পাগাড়, ফকির মার্কেট, ৪৩ নং ওয়ার্ড, টঙ্গী, গাজীপুর, ঢাকা, বাংলাদেশ। চেয়ারম্যান: শামসুজ্জামান সম্রাট।" />
+  <meta name="theme-color" content="#0B5CAD" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Samrat Trust" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="app-header no-print">
+    <div class="header-inner">
+      <button type="button" class="brand-btn" onclick="navigate('home')">
+        <div class="brand-logo-box"><img src="./icons/logo-icon.webp" alt="SAMRAT WELFARE AND TRUST লোগো" /></div>
+        <div class="min-w-0">
+          <div id="hdr-brand-en" class="brand-title truncate">SAMRAT WELFARE AND TRUST</div>
+          <div id="hdr-brand-bn" class="brand-sub truncate">সম্রাট ওয়েলফেয়ার এন্ড ট্রাস্ট</div>
+        </div>
+      </button>
+
+      <nav class="desktop-nav" aria-label="প্রধান মেনু">
+        <button type="button" data-nav="home" class="nav-tab">হোম</button>
+        <button type="button" data-nav="activities" class="nav-tab">কার্যক্রম</button>
+        <button type="button" data-nav="amal" class="nav-tab">আমল প্রতিযোগিতা</button>
+        <button type="button" data-nav="about" class="nav-tab">ট্রাস্ট সম্পর্কে</button>
+        <button type="button" data-nav="profile" class="nav-tab">প্রোফাইল</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" onclick="openAdminPanel('payments')" title="অ্যাডমিন / পেমেন্ট একাউন্ট সেটিংস" aria-label="অ্যাডমিন প্যানেল">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+        <button id="theme-toggle-btn" type="button" class="icon-btn" onclick="toggleTheme()" aria-label="থিম পরিবর্তন"></button>
+        <button type="button" class="profile-chip" onclick="navigate('profile')">
+          <span id="hdr-avatar" class="profile-chip-avatar"></span>
+          <span id="hdr-profile-name" class="profile-chip-name truncate">প্রোফাইল</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- ==================== VIEW: HOME ==================== -->
+    <section id="view-home" class="view-section stack">
+      <div id="home-install-banner" class="install-banner hidden no-print"></div>
+
+      <div class="hero">
+        <svg class="hero-wm" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <polygon points="100,10 124,72 190,72 138,112 158,176 100,138 42,176 62,112 10,72 76,72" stroke="currentColor" stroke-width="2"/>
+          <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <div class="hero-grid">
+          <div class="stack-sm">
+            <div id="home-tagline" class="hero-eyebrow">আসসালামু আলাইকুম — মানবতার সেবায়, ইখলাস ও স্বচ্ছতার সাথে</div>
+            <h1 class="hero-title">সম্রাট ওয়েলফেয়ার এন্ড ট্রাস্টের সাথে কল্যাণ ও আমলের পথে এগিয়ে চলুন</h1>
+            <p class="hero-desc">দান ও সমাজসেবায় অংশ নিন, যাকাত হিসাব করুন, দৈনিক আমল প্রতিযোগিতায় প্রোফাইল খুলে যোগ দিন এবং আমাদের প্রতিটি তহবিলের স্বচ্ছ বিবরণ জানুন।</p>
+            <p id="home-chairman-line" style="font-size:12.5px;font-weight:600;color:var(--fg)">চেয়ারম্যান: শামসুজ্জামান সম্রাট • পাগাড়, ফকির মার্কেট, ৪৩ নং ওয়ার্ড, টঙ্গী, গাজীপুর, ঢাকা, বাংলাদেশ।</p>
+            <div class="row-wrap" style="padding-top:4px">
+              <button type="button" class="btn btn-primary" onclick="openDonateModal()">এখনই দান করুন</button>
+              <button type="button" class="btn btn-teal" onclick="navigate('amal')">আমলে যোগ দিন</button>
+              <button id="home-profile-cta" type="button" class="btn btn-outline" onclick="navigate('profile')">প্রোফাইল খুলুন →</button>
+            </div>
+          </div>
+
+          <div class="hero-logo-card">
+            <div class="hero-logo-frame"><img src="./icons/logo-full.webp" alt="SAMRAT WELFARE AND TRUST অফিসিয়াল লোগো" /></div>
+            <div class="hero-verse">
+              <div class="row-between" style="font-size:12px;color:var(--muted)"><strong style="color:var(--brand)">আজকের অনুপ্রেরণা</strong><span>সূরা আল-বাকারা: ১৪৮</span></div>
+              <div class="arabic">فَاسْتَبِقُوا الْخَيْرَاتِ</div>
+              <p style="font-size:13px">“অতএব, তোমরা কল্যাণকর কাজে একে অপরের সাথে প্রতিযোগিতা করো।”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="home-stats" class="grid-2-lg4"></div>
+
+      <div class="grid-2-lg4">
+        <button type="button" class="quick-btn" onclick="openDonateModal()">
+          <span class="icon-box" style="background:var(--brand-soft);color:var(--brand)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6.5-4.35-9-8.5C1.1 9.3 3 5 7 5c2.1 0 3.7 1.1 5 2.7C13.3 6.1 14.9 5 17 5c4 0 5.9 4.3 4 7.5-2.5 4.15-9 8.5-9 8.5z"/></svg></span>
+          <div class="min-w-0"><div style="font-weight:700;font-size:13.5px">দান ও সাদাকাহ</div><div style="font-size:12px;color:var(--muted)">রসিদসহ দান</div></div>
+        </button>
+        <button type="button" class="quick-btn" onclick="openZakatCalculator()">
+          <span class="icon-box" style="background:var(--warning-soft);color:var(--warning)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg></span>
+          <div class="min-w-0"><div style="font-weight:700;font-size:13.5px">যাকাত ক্যালকুলেটর</div><div style="font-size:12px;color:var(--muted)">২.৫% সঠিক হিসাব</div></div>
+        </button>
+        <button type="button" class="quick-btn" onclick="navigate('amal')">
+          <span class="icon-box" style="background:var(--success-soft);color:var(--success)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg></span>
+          <div class="min-w-0"><div style="font-weight:700;font-size:13.5px">আমল ও তাসবিহ</div><div style="font-size:12px;color:var(--muted)">স্ট্রিক ও লিডারবোর্ড</div></div>
+        </button>
+        <button type="button" class="quick-btn" onclick="openAdminPanel('payments')">
+          <span class="icon-box" style="background:var(--teal-soft);color:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+          <div class="min-w-0"><div style="font-weight:700;font-size:13.5px">পেমেন্ট সেটিংস</div><div id="home-quick-pay-sub" style="font-size:12px;color:var(--muted)">একাউন্ট যোগ করুন</div></div>
+        </button>
+      </div>
+
+      <div class="stack-sm">
+        <div class="row-between">
+          <div><h2 style="font-size:19px;font-weight:700">চলমান গুরুত্বপূর্ণ কার্যক্রম</h2><p style="font-size:12px;color:var(--muted)">জরুরি প্রয়োজন ও নিয়মিত কল্যাণমূলক প্রকল্প</p></div>
+          <button type="button" class="link-btn" onclick="navigate('activities')">সব দেখুন →</button>
+        </div>
+        <div id="home-featured" class="grid-1-md3"></div>
+      </div>
+
+      <div class="split-12">
+        <div class="stack-sm">
+          <div class="row-between"><h2 style="font-size:18px;font-weight:700">চলমান আমল প্রতিযোগিতা</h2><button type="button" class="link-btn" onclick="navigate('amal')">সব আমল →</button></div>
+          <div id="home-amals" class="stack-xs"></div>
+        </div>
+        <div class="stack-sm">
+          <div class="row-between"><h2 style="font-size:18px;font-weight:700">শীর্ষ আমল প্রতিযোগী</h2><button type="button" class="link-btn" onclick="navigate('amal');setAmalTab('leaderboard')">সবাই →</button></div>
+          <div id="home-leaderboard" class="card stack-xs"></div>
+        </div>
+      </div>
+
+      <div class="card stack-xs">
+        <div class="row-between"><h2 style="font-size:17px;font-weight:700">সাম্প্রতিক ঘোষণা ও আপডেট</h2><button type="button" class="link-btn" onclick="openAdminPanel('people')">+ ঘোষণা দিন</button></div>
+        <div id="home-updates" class="divider-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: ACTIVITIES ==================== -->
+    <section id="view-activities" class="view-section hidden stack">
+      <div class="row-between" style="flex-wrap:wrap">
+        <div>
+          <h1 style="font-size:22px;font-weight:700">ট্রাস্টের কার্যক্রম ও দান</h1>
+          <p style="font-size:13px;color:var(--muted)">পছন্দের খাতে অংশ নিন অথবা যাকাত হিসাব করে দান করুন</p>
+        </div>
+        <div class="row-wrap" style="width:100%;max-width:410px">
+          <div class="search-wrap" style="flex:1;min-width:180px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="act-search" class="input" type="search" placeholder="কার্যক্রম খুঁজুন..." />
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" onclick="openZakatCalculator()">যাকাত হিসাব</button>
+        </div>
+      </div>
+      <div id="act-cats" class="chip-strip"></div>
+      <div id="act-grid" class="grid-1-md3"></div>
+    </section>
+
+    <!-- ==================== VIEW: AMAL ==================== -->
+    <section id="view-amal" class="view-section hidden stack">
+      <div class="row-between" style="flex-wrap:wrap">
+        <div>
+          <h1 style="font-size:22px;font-weight:700">আমল প্রতিযোগিতা ও তাসবিহ</h1>
+          <p style="font-size:13px;color:var(--muted)">প্রোফাইল খুলে আমলে যোগ দিন অথবা নিজের লক্ষ্য তৈরি করুন</p>
+        </div>
+        <button type="button" class="btn btn-teal btn-sm" onclick="openCreateCustomAmal()">+ নিজের আমল তৈরি করুন</button>
+      </div>
+
+      <div class="info-strip">
+        <span><strong style="color:var(--brand)">নিয়তের কথা:</strong> প্রতিটি আমল কেবল আল্লাহর সন্তুষ্টির জন্য। কল্যাণকর কাজে পরস্পরকে উৎসাহিত করুন।</span>
+        <button id="amal-profile-hint" type="button" class="link-btn" onclick="openProfileModal()">প্রোফাইল খুলুন</button>
+      </div>
+
+      <div class="segmented">
+        <button type="button" data-amal-tab="list" class="seg-btn active">প্রতিযোগিতা</button>
+        <button type="button" data-amal-tab="my" class="seg-btn">আমার আমল</button>
+        <button type="button" data-amal-tab="leaderboard" class="seg-btn">লিডারবোর্ড</button>
+      </div>
+
+      <div id="amal-panel-list" class="stack-sm">
+        <div id="amal-chips" class="chip-strip"></div>
+        <div id="amal-grid" class="grid-1-md3"></div>
+      </div>
+      <div id="amal-panel-my" class="hidden">
+        <div id="amal-my-body"></div>
+      </div>
+      <div id="amal-panel-leaderboard" class="hidden stack-sm">
+        <div class="row-between" style="flex-wrap:wrap">
+          <span style="font-size:12.5px;color:var(--muted)">আমল লগ করার সাথে সাথে আপনার অবস্থান লাইভ আপডেট হবে।</span>
+          <select id="lb-filter" class="select" style="width:auto;min-width:200px"></select>
+        </div>
+        <div class="card" style="padding:6px 14px"><div id="lb-list" class="divider-list"></div></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: ABOUT TRUST ==================== -->
+    <section id="view-about" class="view-section hidden stack">
+      <div class="hero">
+        <div class="split-about" style="position:relative;z-index:1">
+          <div class="stack-xs">
+            <div class="hero-eyebrow">আমাদের সম্পর্কে • মানবতার সেবায় অঙ্গীকারবদ্ধ</div>
+            <h1 id="abt-name-en" style="font-size:26px;font-weight:700">SAMRAT WELFARE AND TRUST</h1>
+            <p id="abt-desc" class="hero-desc"></p>
+            <div class="row-wrap" style="padding-top:6px">
+              <button type="button" class="btn btn-primary btn-sm" onclick="openAdminPanel('payments')">বিকাশ / নগদ / ব্যাংক সেটিংস</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openInstallGuide()">Android ও iPhone ইনস্টল</button>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:center">
+            <div style="background:#fff;border-radius:18px;padding:10px;border:1px solid var(--border);box-shadow:var(--shadow-sm);max-width:260px;width:100%">
+              <img src="./icons/logo-full.webp" alt="SAMRAT WELFARE AND TRUST লোগো" style="border-radius:10px;width:100%" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-1-md3">
+        <div class="card stack-xs"><span class="badge badge-brand" style="align-self:flex-start">লক্ষ্য (Mission)</span><h2 style="font-size:16px;font-weight:700">সঠিক স্থানে আমানত পৌঁছানো</h2><p style="font-size:13px;color:var(--muted)">ইখলাস, স্বচ্ছতা ও জবাবদিহিতার মাধ্যমে দান ও যাকাতের অর্থ প্রকৃত হকদারদের কাছে সম্মানজনকভাবে পৌঁছে দেওয়া।</p></div>
+        <div class="card stack-xs"><span class="badge badge-teal" style="align-self:flex-start">স্বপ্ন (Vision)</span><h2 style="font-size:16px;font-weight:700">সহমর্মী ও নৈতিক সমাজ</h2><p style="font-size:13px;color:var(--muted)">এমন একটি সমাজ গড়ে তোলা যেখানে অসহায় মানুষের মুখে হাসি ফুটবে এবং সবাই নেক আমলের প্রতিযোগিতায় অংশ নেবে।</p></div>
+        <div class="card stack-xs"><span class="badge badge-success" style="align-self:flex-start">মূল্যবোধ (Values)</span><h2 style="font-size:16px;font-weight:700">আমানতদারিতা ও মানবিকতা</h2><p style="font-size:13px;color:var(--muted)">১০০% আর্থিক স্বচ্ছতা, দল-মত নির্বিশেষে মানবিক সেবা এবং গোপনীয়তা ও সম্মান রক্ষা।</p></div>
+      </div>
+
+      <div class="split-12">
+        <div class="card stack-sm">
+          <div class="row-between"><div><h2 style="font-size:17px;font-weight:700">তহবিল বণ্টন ও স্বচ্ছতা চিত্র</h2><p style="font-size:12px;color:var(--muted)">খাতভিত্তিক আনুমানিক বরাদ্দ নীতি</p></div><span class="badge badge-success">স্বচ্ছ নীতি</span></div>
+          <div id="fund-chart"></div>
+        </div>
+        <div class="card stack-sm">
+          <div class="row-between">
+            <div><h2 style="font-size:17px;font-weight:700">সরাসরি দান পাঠানোর মাধ্যম</h2><p style="font-size:12px;color:var(--muted)">বিকাশ, নগদ, রকেট ও ব্যাংক একাউন্ট</p></div>
+            <button type="button" class="link-btn" onclick="openAdminPanel('payments')">+ যোগ/পরিবর্তন</button>
+          </div>
+          <div id="abt-payments"></div>
+        </div>
+      </div>
+
+      <div class="stack-sm">
+        <div class="row-between">
+          <div><h2 style="font-size:19px;font-weight:700">ট্রাস্টি বোর্ড ও পরিচালনা পর্ষদ</h2><p style="font-size:12px;color:var(--muted)">অ্যাডমিন প্যানেল থেকে সদস্য যোগ বা পরিবর্তন করা যাবে</p></div>
+          <button type="button" class="link-btn" onclick="openAdminPanel('people')">সম্পাদনা →</button>
+        </div>
+        <div id="abt-trustees" class="grid-1-sm2-lg4"></div>
+      </div>
+
+      <div class="card">
+        <h2 style="font-size:17px;font-weight:700;margin-bottom:4px">সচরাচর জিজ্ঞাসিত প্রশ্ন (FAQ)</h2>
+        <div id="abt-faq" class="divider-list"></div>
+      </div>
+
+      <div class="split-12" id="volunteer-section">
+        <div class="card stack-sm">
+          <div class="row-between"><h2 style="font-size:17px;font-weight:700">কার্যালয় ও যোগাযোগ</h2><button type="button" class="link-btn" onclick="openAdminPanel('info')">সম্পাদনা</button></div>
+          <div class="sub-card"><div style="font-size:12px;color:var(--muted)">চেয়ারম্যান ও প্রতিষ্ঠাতা</div><strong id="abt-chairman" style="font-size:14.5px;color:var(--brand)">শামসুজ্জামান সম্রাট</strong></div>
+          <div class="sub-card"><div style="font-size:12px;color:var(--muted)">প্রধান কার্যালয়ের ঠিকানা</div><strong id="abt-address" style="font-size:13.5px">পাগাড়, ফকির মার্কেট, ৪৩ নং ওয়ার্ড, টঙ্গী, গাজীপুর, ঢাকা, বাংলাদেশ।</strong></div>
+          <div class="grid-1-sm2">
+            <div class="sub-card"><div style="font-size:12px;color:var(--muted)">হটলাইন</div><div id="abt-hotline" style="font-size:13px;font-weight:600">অ্যাডমিন প্যানেল থেকে যুক্ত করুন</div></div>
+            <div class="sub-card"><div style="font-size:12px;color:var(--muted)">ইমেইল</div><div id="abt-email" style="font-size:13px;font-weight:600">অ্যাডমিন প্যানেল থেকে যুক্ত করুন</div></div>
+          </div>
+          <div class="sub-card"><div style="font-size:12px;color:var(--muted)">অফিস সময়</div><div id="abt-hours" style="font-size:13px;font-weight:600">শনি–বৃহস্পতি, সকাল ৯টা – রাত ৯টা</div></div>
+        </div>
+
+        <form id="vol-form" class="card stack-sm">
+          <div><h2 style="font-size:17px;font-weight:700">স্বেচ্ছাসেবক আবেদন বা বার্তা</h2><p style="font-size:12px;color:var(--muted)">আবেদন সরাসরি অ্যাডমিন ইনবক্সে জমা হবে</p></div>
+          <div class="grid-1-sm2">
+            <div class="field"><label class="label" for="vol-name">পূর্ণ নাম *</label><input id="vol-name" class="input" required placeholder="আপনার নাম" /></div>
+            <div class="field"><label class="label" for="vol-phone">মোবাইল নম্বর *</label><input id="vol-phone" class="input" required type="tel" placeholder="01XXXXXXXXX" /></div>
+          </div>
+          <div class="grid-1-sm2">
+            <div class="field"><label class="label" for="vol-area">এলাকা / জেলা</label><input id="vol-area" class="input" placeholder="টঙ্গী, গাজীপুর" /></div>
+            <div class="field"><label class="label" for="vol-role">বিষয়</label><select id="vol-role" class="select"><option>স্বেচ্ছাসেবক হতে চাই</option><option>দান বা যাকাত তথ্য</option><option>সহায়তার আবেদন</option><option>পরামর্শ</option></select></div>
+          </div>
+          <div class="field"><label class="label" for="vol-msg">বার্তা / বিস্তারিত *</label><textarea id="vol-msg" class="textarea" required placeholder="বিস্তারিত লিখুন..."></textarea></div>
+          <button type="submit" class="btn btn-primary">আবেদন / বার্তা পাঠান</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: PROFILE ==================== -->
+    <section id="view-profile" class="view-section hidden">
+      <div id="profile-body"></div>
+    </section>
+
+    <footer class="app-footer no-print">
+      <div class="row" style="justify-content:center;gap:8px">
+        <img src="./icons/logo-icon.webp" alt="" style="width:20px;height:20px;border-radius:5px;background:#fff;padding:1px;border:1px solid var(--border)" />
+        <strong id="footer-brand" style="color:var(--fg)">SAMRAT WELFARE AND TRUST — সম্রাট ওয়েলফেয়ার এন্ড ট্রাস্ট</strong>
+      </div>
+      <div id="footer-address">চেয়ারম্যান: শামসুজ্জামান সম্রাট • ঠিকানা: পাগাড়, ফকির মার্কেট, ৪৩ নং ওয়ার্ড, টঙ্গী, গাজীপুর, ঢাকা, বাংলাদেশ।</div>
+      <div>অফলাইন-সক্ষম Android ও iOS অ্যাপ (PWA)। ডেটা এই ডিভাইসে সংরক্ষিত থাকে এবং অ্যাডমিন ব্যাকআপ দিয়ে অন্য ফোনে নেওয়া যাবে।</div>
+    </footer>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav no-print" aria-label="মোবাইল মেনু">
+    <button type="button" data-nav="home" class="mobile-nav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>হোম</span>
+    </button>
+    <button type="button" data-nav="activities" class="mobile-nav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6.5-4.35-9-8.5C1.1 9.3 3 5 7 5c2.1 0 3.7 1.1 5 2.7C13.3 6.1 14.9 5 17 5c4 0 5.9 4.3 4 7.5-2.5 4.15-9 8.5-9 8.5z"/></svg>
+      <span>কার্যক্রম</span>
+    </button>
+    <button type="button" data-nav="amal" class="mobile-nav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <span>আমল</span>
+    </button>
+    <button type="button" data-nav="about" class="mobile-nav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>ট্রাস্ট</span>
+    </button>
+    <button type="button" data-nav="profile" class="mobile-nav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>প্রোফাইল</span>
+    </button>
+  </nav>
+
+  <!-- Modal -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-card" class="modal-card"><div id="modal-body"></div></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast-root" class="toast-root no-print"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
